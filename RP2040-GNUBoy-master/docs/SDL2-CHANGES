@@ -1,0 +1,28 @@
+This document outlines the changes present in this fork.
+
+The main purpose of this port/project has been to port the Gnuboy SDL feature 
+set to SDL2 and provide modern builds and build files for GNUBoy. GNUBoy was introduced
+to me via an arduino port, so getting the old codebase working on modern Linux, then
+Mac and Windows. I have ported the SDL rendering and joystick code, with small changes to
+the SDL sound engine. 
+
+The original documentation is included in this repository, and is still semi valid. As this program
+comes with no warranty or support, you are on your own if you have issues. Hopefully these legacy
+documents can help in that case.
+
+KNOWN ISSUES:
+- Alert window doesn't work correctly in fullscreen mode
+
+1.2.1 changes
+- Updates to SDL sound code
+- Documentation / rc file samples
+
+
+1.2.0 changes
+
+- Many SDL Bugfixes
+- Integer scaling (new integer_scale rc variable)
+- Joystick/Gamepad rewrite (new joy_deadzone rc variable)
+- Rumble Support (new joy_rumble_strength rc variable)
+
+Feel free to fork or contribute!
